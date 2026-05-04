@@ -177,9 +177,3 @@ docker push <ECR_URI>
 * Dominio personalizado
 * Auto scaling avanzado
 * Observabilidad con Prometheus/Grafana
-
----
-
-## 👨‍💻 Autor
-
-Jorge
